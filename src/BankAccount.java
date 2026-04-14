@@ -6,6 +6,7 @@ public class BankAccount {
     }
 
     public void deposit(double amount) {
+        setBalance(this.balance + amount);
 
     }
 
@@ -18,8 +19,9 @@ public class BankAccount {
     }
 
     private void setBalance(double balance) {
-        if (balance >  0) {
-            this.balance =  balance;
+        if (balance < 0) {
+            throw new IllegalArgumentException("Balance cannot be negative");
         }
+        this.balance = balance;
     }
 }
