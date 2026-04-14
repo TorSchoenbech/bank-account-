@@ -5,8 +5,10 @@ public class Main {
             account.withdraw(-1500);
         } catch (IllegalArgumentException e) {
             System.out.println("Fejl: " + e.getMessage());
+        } catch (Exception e) {
+            System.out.println("anden fejl");
+
         }
-
     }
-
 }
+
