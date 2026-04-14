@@ -11,6 +11,7 @@ public class BankAccount {
     }
 
     public void withdraw(double amount) {
+        setBalance(this.balance + amount);
 
     }
 
